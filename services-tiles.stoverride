@@ -1,0 +1,56 @@
+name: "服务检测磁贴"
+desc: "Google / Google Voice / TikTok / Telegram 连通性与延迟，显示在第三方服务面板"
+category: "Tile"
+icon: "network"
+
+tiles:
+  - name: svc-google
+    interval: 600
+    collapsed: true
+    title: Google
+    content: 加载中
+    icon: globe
+    backgroundColor: '#4285F4'
+    url: https://www.google.com/
+    argument: '{"name": "google"}'
+  - name: svc-googlevoice
+    interval: 600
+    collapsed: true
+    title: Google Voice
+    content: 加载中
+    icon: phone.fill
+    backgroundColor: '#34A853'
+    url: https://voice.google.com/
+    argument: '{"name": "googlevoice"}'
+  - name: svc-tiktok
+    interval: 600
+    collapsed: true
+    title: TikTok
+    content: 加载中
+    icon: music.note
+    backgroundColor: '#2B2B2B'
+    url: https://www.tiktok.com/
+    argument: '{"name": "tiktok"}'
+  - name: svc-telegram
+    interval: 600
+    collapsed: true
+    title: Telegram
+    content: 加载中
+    icon: paperplane.fill
+    backgroundColor: '#229ED9'
+    url: https://telegram.org/
+    argument: '{"name": "telegram"}'
+
+script-providers:
+  svc-google:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/check.js
+    interval: 86400
+  svc-googlevoice:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/check.js
+    interval: 86400
+  svc-tiktok:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/check.js
+    interval: 86400
+  svc-telegram:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/check.js
+    interval: 86400

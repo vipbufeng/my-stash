@@ -1,0 +1,52 @@
+name: "网络检测入口"
+desc: "cha.la / ip.net.coffee / test-ipv6.com / dnsleaktest.com 一键跳转，显示在第三方服务面板"
+category: "Tile"
+icon: "speedometer"
+
+tiles:
+  - name: tool-chala
+    interval: 86400
+    collapsed: true
+    title: cha.la 场景检测
+    content: 点击打开
+    icon: checkmark.seal.fill
+    backgroundColor: '#663399'
+    url: https://www.cha.la/en/tools/scenarios
+  - name: tool-ipcoffee
+    interval: 86400
+    collapsed: true
+    title: IP 检测
+    content: ip.net.coffee
+    icon: location.circle.fill
+    backgroundColor: '#8E5A2B'
+    url: https://ip.net.coffee/
+  - name: tool-ipv6
+    interval: 86400
+    collapsed: true
+    title: IPv6 测试
+    content: test-ipv6.com
+    icon: 6.circle.fill
+    backgroundColor: '#1F7A8C'
+    url: https://test-ipv6.com/
+  - name: tool-dnsleak
+    interval: 86400
+    collapsed: true
+    title: DNS 泄漏测试
+    content: dnsleaktest.com
+    icon: lock.shield.fill
+    backgroundColor: '#B03A2E'
+    url: https://dnsleaktest.com/
+
+script-providers:
+  tool-chala:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/link.js
+    interval: 86400
+  tool-ipcoffee:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/link.js
+    interval: 86400
+  tool-ipv6:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/link.js
+    interval: 86400
+  tool-dnsleak:
+    url: https://raw.githubusercontent.com/vipbufeng/my-stash/main/link.js
+    interval: 86400
