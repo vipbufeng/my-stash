@@ -1,0 +1,28 @@
+name: "TikTok"
+desc: "TikTok 国际版分流，独立策略组（请选目标地区的节点）"
+category: "服务分流"
+
+proxy-groups:
+  - name: "🎵 TikTok"
+    type: select
+    include-all-proxies: true
+
+rules:
+  - DOMAIN-SUFFIX,tiktok.com,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokv.com,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokv.us,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokcdn.com,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokcdn-us.com,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokd.net,🎵 TikTok
+  - DOMAIN-SUFFIX,tiktokd.org,🎵 TikTok
+  - DOMAIN-SUFFIX,tik-tokapi.com,🎵 TikTok
+  - DOMAIN-SUFFIX,ttwstatic.com,🎵 TikTok
+  - DOMAIN-SUFFIX,byteoversea.com,🎵 TikTok
+  - DOMAIN-SUFFIX,ibytedtos.com,🎵 TikTok
+  - DOMAIN-SUFFIX,ibyteimg.com,🎵 TikTok
+  - DOMAIN-SUFFIX,ipstatp.com,🎵 TikTok
+  - DOMAIN-SUFFIX,isnssdk.com,🎵 TikTok
+  - DOMAIN-SUFFIX,muscdn.com,🎵 TikTok
+  - DOMAIN-SUFFIX,musical.ly,🎵 TikTok
+  - DOMAIN-SUFFIX,sgsnssdk.com,🎵 TikTok
+  - DOMAIN-KEYWORD,-tiktokcdn,🎵 TikTok

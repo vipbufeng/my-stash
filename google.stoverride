@@ -1,0 +1,49 @@
+name: "Google 服务 + Google Voice"
+desc: "谷歌全家桶(搜索/Gmail/Play/YouTube等)与 Google Voice 分流，各自独立策略组"
+category: "服务分流"
+
+proxy-groups:
+  - name: "🎙 Google Voice"
+    type: select
+    include-all-proxies: true
+  - name: "🔍 Google"
+    type: select
+    include-all-proxies: true
+
+rules:
+  # ---- Google Voice 必须写在 Google 之前（voice.google.com 属于 google.com 的子域）----
+  - DOMAIN,voice.google.com,🎙 Google Voice
+  - DOMAIN-SUFFIX,googlevoice.com,🎙 Google Voice
+  - DOMAIN,voice.clients6.google.com,🎙 Google Voice
+  - DOMAIN,signaler-pa.clients6.google.com,🎙 Google Voice
+  - DOMAIN,signaler-pa.googleapis.com,🎙 Google Voice
+  - DOMAIN,voice-pa.googleapis.com,🎙 Google Voice
+  - DOMAIN,hangouts.google.com,🎙 Google Voice
+  - DOMAIN,chat.google.com,🎙 Google Voice
+  # ---- Google 通用 ----
+  - DOMAIN-SUFFIX,google.com,🔍 Google
+  - DOMAIN-SUFFIX,google.com.hk,🔍 Google
+  - DOMAIN-SUFFIX,googleapis.com,🔍 Google
+  - DOMAIN-SUFFIX,gstatic.com,🔍 Google
+  - DOMAIN-SUFFIX,googleusercontent.com,🔍 Google
+  - DOMAIN-SUFFIX,ggpht.com,🔍 Google
+  - DOMAIN-SUFFIX,gvt1.com,🔍 Google
+  - DOMAIN-SUFFIX,gvt2.com,🔍 Google
+  - DOMAIN-SUFFIX,gmail.com,🔍 Google
+  - DOMAIN-SUFFIX,googlemail.com,🔍 Google
+  - DOMAIN-SUFFIX,googleapps.com,🔍 Google
+  - DOMAIN-SUFFIX,googlesyndication.com,🔍 Google
+  - DOMAIN-SUFFIX,googleadservices.com,🔍 Google
+  - DOMAIN-SUFFIX,googletagmanager.com,🔍 Google
+  - DOMAIN-SUFFIX,google-analytics.com,🔍 Google
+  - DOMAIN-SUFFIX,doubleclick.net,🔍 Google
+  - DOMAIN-SUFFIX,withgoogle.com,🔍 Google
+  - DOMAIN-SUFFIX,android.com,🔍 Google
+  - DOMAIN-SUFFIX,app-measurement.com,🔍 Google
+  - DOMAIN-SUFFIX,1e100.net,🔍 Google
+  - DOMAIN-SUFFIX,youtube.com,🔍 Google
+  - DOMAIN-SUFFIX,youtu.be,🔍 Google
+  - DOMAIN-SUFFIX,ytimg.com,🔍 Google
+  - DOMAIN-SUFFIX,googlevideo.com,🔍 Google
+  - DOMAIN-SUFFIX,youtube-nocookie.com,🔍 Google
+  - DOMAIN-SUFFIX,recaptcha.net,🔍 Google
