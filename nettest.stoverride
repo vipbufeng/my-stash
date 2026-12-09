@@ -5,7 +5,7 @@ category: "服务分流"
 proxy-groups:
   - name: "🧪 检测工具"
     type: select
-    include-all-proxies: true
+    include-all: true
 
 rules:
   # 场景检测(流媒体/AI解锁)

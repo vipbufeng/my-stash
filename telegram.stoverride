@@ -5,7 +5,7 @@ category: "服务分流"
 proxy-groups:
   - name: "✈️ Telegram"
     type: select
-    include-all-proxies: true
+    include-all: true
 
 rules:
   - DOMAIN-SUFFIX,t.me,✈️ Telegram

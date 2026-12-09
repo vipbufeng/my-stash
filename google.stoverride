@@ -5,10 +5,10 @@ category: "服务分流"
 proxy-groups:
   - name: "🎙 Google Voice"
     type: select
-    include-all-proxies: true
+    include-all: true
   - name: "🔍 Google"
     type: select
-    include-all-proxies: true
+    include-all: true
 
 rules:
   # ---- Google Voice 必须写在 Google 之前（voice.google.com 属于 google.com 的子域）----
